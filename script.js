@@ -271,7 +271,7 @@
     set(st.x);
     w.gsap.to(st, {
       x: 940, ease: 'none', onUpdate: function () { set(st.x); },
-      scrollTrigger: { trigger: '.pass', start: 'top 82%', end: 'bottom 28%', scrub: 0.6 }
+      scrollTrigger: { trigger: '.pass', start: 'top 80%', end: 'bottom 45%', scrub: 0.35 }
     });
   }
 
@@ -463,7 +463,7 @@
       if (!w.SplitText) return g.from(el, Object.assign({ y: 30, opacity: 0 }, opts));
       var s = w.SplitText.create(el, { type: 'lines', mask: 'lines', linesClass: 'ln' });
       splits.push(s);
-      return g.from(s.lines, Object.assign({ yPercent: 105, duration: 1.1, stagger: 0.09 }, opts));
+      return g.from(s.lines, Object.assign({ yPercent: 105, duration: 1.1, stagger: 0.09, onComplete: function () { try { s.revert(); } catch (e) {} var k = splits.indexOf(s); if (k > -1) splits.splice(k, 1); } }, opts));
     }
     var doFonts = (d.fonts && d.fonts.ready) || Promise.resolve();
     doFonts.then(function () {
@@ -515,8 +515,8 @@
     g.from('.fact-stars i', { scale: 0, duration: 0.4, stagger: 0.1, scrollTrigger: { trigger: '.fact-stars', start: 'top 90%', once: true } });
 
     /* герой уходит */
-    g.to('.hero-media', { yPercent: 8, scale: 1.05, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-    g.to('.hero-in', { y: -50, opacity: 0.2, ease: 'none', scrollTrigger: { trigger: '.hero', start: '35% top', end: 'bottom top', scrub: true } });
+    g.fromTo('.hero-media', { yPercent: 0 }, { yPercent: 10, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    g.fromTo('.hero-in', { y: 0 }, { y: -40, ease: 'none', immediateRender: false, scrollTrigger: { trigger: '.hero', start: '35% top', end: 'bottom top', scrub: true } });
 
     /* плита раскрывается из рамки */
     g.fromTo('.plate', { scale: 0.93, y: 50 }, { scale: 1, y: 0, ease: 'none', scrollTrigger: { trigger: '.plate', start: 'top 98%', end: 'top 45%', scrub: 0.4 } });
@@ -532,6 +532,8 @@
       });
     }
   }
+
+  w.addEventListener('load', function () { if (w.ScrollTrigger) w.ScrollTrigger.refresh(); });
 
   /* ---------- запуск ---------- */
   function boot() {
