@@ -527,7 +527,7 @@
     });
     g.fromTo('.about-rings i', { scale: 0.72 }, { scale: 1.08, stagger: 0.08, ease: 'none', scrollTrigger: { trigger: '.about', start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
     if (!mqM.matches) {
-      $$('.team-ph').forEach(function (p, i) {
+      $$('.member').forEach(function (p, i) {
         g.fromTo(p, { y: i === 1 ? 46 : 0 }, { y: i === 1 ? -46 : 0, ease: 'none', scrollTrigger: { trigger: '.team-row', start: 'top bottom', end: 'bottom top', scrub: 0.6 } });
       });
     }
