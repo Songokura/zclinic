@@ -34,7 +34,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500&amp;family=Golos+Text:wght@400;500;600&amp;display=swap" rel="stylesheet"></noscript>
 <link rel="preload" as="image" href="assets/video/laser-hero-poster.webp" media="(min-width: 761px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/video/laser-hero-m2-poster.webp" media="(max-width: 760px)" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=20261204-8">
+<link rel="stylesheet" href="styles.css?v=20261205-1">
 <script src="https://lead-bot.sultan-askarov-kz.workers.dev/t.js" data-site="zclinic" defer></script>
 </head>
 <body>
@@ -110,7 +110,7 @@
   <div class="wrap hero-in">
     <p class="kicker kicker-light"><i class="aim"></i><span data-i18n="hero.kicker">Кокшетау · Косметология ZCLINIC · 6&nbsp;лет работы</span></p>
     <h1 class="hero-h1" data-split data-i18n="hero.h1">Лазерная и&nbsp;инъекционная косметология в&nbsp;Кокшетау</h1>
-    <p class="hero-lead" data-i18n="hero.lead">Ботулинотерапия 3&nbsp;зон&nbsp;- 35&nbsp;000&nbsp;тг, фулфейс&nbsp;- 55&nbsp;000&nbsp;тг. Контурная пластика губ&nbsp;- 39&nbsp;000&nbsp;тг. Лазерное удаление татуажа и&nbsp;татуировок&nbsp;- от&nbsp;10&nbsp;000&nbsp;тг.</p>
+    <p class="hero-lead" data-i18n="hero.lead"><span class="ln">Ботулинотерапия 3&nbsp;зон&nbsp;- 35&nbsp;000&nbsp;тг</span><span class="ln">Ботулинотерапия Full face&nbsp;- 55&nbsp;000&nbsp;тг</span><span class="ln">Контурная пластика губ&nbsp;- 39&nbsp;000&nbsp;тг</span><span class="ln">Лазерное удаление татуажа и&nbsp;татуировок&nbsp;- от&nbsp;10&nbsp;000&nbsp;тг</span></p>
     <div class="hero-cta">
       <a class="btn btn-gold" href="#forma"><span data-i18n="hero.book">Записаться на приём</span><svg class="ic"><use href="#ic-arr"/></svg></a>
       <a class="btn btn-ghost" data-wa href="https://wa.me/77083859247" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-wa"/></svg><span data-i18n="hero.wa">Написать в WhatsApp</span></a>
@@ -127,13 +127,18 @@
     <header class="head">
       <p class="kicker"><i class="aim"></i><span data-i18n="inj.kicker">Инъекционные процедуры</span></p>
       <h2 data-split data-i18n="inj.h2">Ботулинотерапия и&nbsp;контурная пластика губ</h2>
-      <p class="lead" data-i18n="inj.lead">Принцип клиники&nbsp;- не&nbsp;навредить и&nbsp;подчеркнуть естественность красоты. Процедуры проводят специалисты с&nbsp;высшим образованием на&nbsp;сертифицированных препаратах.</p>
+      <p class="lead" data-i18n="inj.lead">Принцип клиники&nbsp;- не&nbsp;навредить, а&nbsp;подчеркнуть естественность красоты. Процедуры проводят специалисты с&nbsp;высшим образованием на&nbsp;сертифицированных препаратах.</p>
     </header>
 
     <div class="inj-grid">
-      <figure class="inj-photo framed" data-reveal="frame">
-        <img src="assets/photos/card-3.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Контурная пластика губ: до и после" data-i18n-alt="inj.alt">
-      </figure>
+      <div class="inj-pics">
+        <figure class="inj-photo inj-botox framed" data-reveal="frame">
+          <img src="assets/photos/botox-inj.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Ботулинотерапия: инъекция в зону лба" data-i18n-alt="inj.alt2">
+        </figure>
+        <figure class="inj-photo inj-lips framed" data-reveal="frame">
+          <img src="assets/photos/card-3.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Контурная пластика губ: до и после" data-i18n-alt="inj.alt">
+        </figure>
+      </div>
 
       <div class="price-list">
         <article class="price" id="botulinoterapiya">
@@ -146,11 +151,11 @@
         </article>
         <article class="price" id="fullface">
           <div class="price-top">
-            <h3 data-i18n="inj.c2.t">Ботулинотерапия фулфейс</h3>
+            <h3 data-i18n="inj.c2.t">Ботулинотерапия Full face</h3>
             <p class="price-sum"><b data-count="55000">55&nbsp;000</b><span data-i18n="cur">тг</span></p>
           </div>
           <p class="price-txt" data-i18n="inj.c2.d">Коррекция мимических морщин по&nbsp;всему лицу за&nbsp;один приём.</p>
-          <a class="btn btn-navy btn-sm" data-wa="Ботулинотерапия фулфейс - 55 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a>
+          <a class="btn btn-navy btn-sm" data-wa="Ботулинотерапия Full face - 55 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a>
         </article>
         <article class="price" id="guby">
           <div class="price-top">
@@ -400,7 +405,51 @@
       <li class="fact"><p class="fact-n"><b>5.0</b><span class="fact-stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></p><p class="fact-t" data-i18n="ab.f3">рейтинг в&nbsp;2ГИС по&nbsp;46&nbsp;отзывам</p></li>
     </ul>
     <p class="fact-cert"><i class="aim"></i><span><b data-i18n="ab.f4n">Сертифицированное оборудование и&nbsp;препараты</b> <span class="fact-cert-t" data-i18n="ab.f4">выбираем для каждой процедуры</span></span></p>
+    <div class="certs">
+      <p class="certs-t" data-i18n="ab.certs">Сертификаты соответствия на&nbsp;аппараты клиники</p>
+      <div class="certs-row">
+        <a class="cert" href="assets/certs/cert-bst.webp" target="_blank" rel="noopener"><img src="assets/certs/cert-bst-s.webp" width="560" height="778" loading="lazy" decoding="async" alt="Сертификат соответствия BST: аппарат для лазерной терапии" data-i18n-alt="ab.c1"></a>
+        <a class="cert" href="assets/certs/cert-sict.webp" target="_blank" rel="noopener"><img src="assets/certs/cert-sict-s.webp" width="560" height="793" loading="lazy" decoding="async" alt="Сертификат соответствия SiCT: аппарат для лазерной эпиляции" data-i18n-alt="ab.c2"></a>
+        <a class="cert" href="assets/certs/cert-enc.webp" target="_blank" rel="noopener"><img src="assets/certs/cert-enc-s.webp" width="537" height="900" loading="lazy" decoding="async" alt="Сертификат соответствия ENC: аппарат магнитной стимуляции мышц тазового дна" data-i18n-alt="ab.c3"></a>
+      </div>
+    </div>
     <a class="link-arr" href="https://2gis.kz/kokshetau/geo/70000001104787059" target="_blank" rel="noopener"><span data-i18n="ab.link">Читать отзывы в 2ГИС</span><svg class="ic"><use href="#ic-arr"/></svg></a>
+  </div>
+</section>
+
+<!-- 8.1 Оборудование и препараты -->
+<section class="sec sec-blue equip" id="oborudovanie">
+  <div class="wrap">
+    <header class="head">
+      <p class="kicker"><i class="aim"></i><span data-i18n="eq.kicker">Оборудование и препараты</span></p>
+      <h2 data-split data-i18n="eq.h2">Аппараты и&nbsp;препараты клиники</h2>
+    </header>
+    <div class="eq-row">
+      <article class="eq">
+        <figure class="eq-ph"><img src="assets/equip/sotilab.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Лазерные аппараты SOTILAB" data-i18n-alt="eq.a1"></figure>
+        <h3 data-i18n="eq.d1t">Лазерные аппараты SOTILAB</h3>
+        <p data-i18n="eq.d1">Удаление татуажа и&nbsp;татуировок, шлифовка шрамов и&nbsp;рубцов</p>
+      </article>
+      <article class="eq">
+        <figure class="eq-ph"><img class="contain" src="assets/equip/laser-qswitch.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Лазерный аппарат с тремя насадками" data-i18n-alt="eq.a2"></figure>
+        <h3 data-i18n="eq.d2t">Лазер для удаления пигмента</h3>
+        <p data-i18n="eq.d2">Удаление татуажа бровей, губ, век и&nbsp;татуировок</p>
+      </article>
+      <article class="eq">
+        <figure class="eq-ph"><img src="assets/equip/tron-kegelya.webp" width="800" height="1000" loading="lazy" decoding="async" alt="Трон Кегеля в кабинете клиники" data-i18n-alt="eq.a3"></figure>
+        <h3 data-i18n="eq.d3t">Трон Кегеля</h3>
+        <p data-i18n="eq.d3">Магнитная стимуляция мышц тазового дна для мужчин и&nbsp;женщин. Пробное посещение&nbsp;- 5&nbsp;000&nbsp;тг</p>
+        <a class="link-arr" data-wa="Трон Кегеля - пробное посещение 5 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="eq.try">Записаться на пробное посещение</span><svg class="ic"><use href="#ic-arr"/></svg></a>
+      </article>
+    </div>
+    <div class="preps">
+      <p class="preps-t"><b data-i18n="eq.p.t">Препараты, которым мы доверяем</b><span data-i18n="eq.p.d">Южная Корея, Франция, Италия</span></p>
+      <div class="preps-row">
+        <figure class="prep"><img src="assets/equip/rejuran.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Препараты Rejuran"><figcaption>Rejuran</figcaption></figure>
+        <figure class="prep"><img src="assets/equip/stylage.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Препарат Stylage M, Vivacy"><figcaption>Stylage</figcaption></figure>
+        <figure class="prep"><img src="assets/equip/hyalual.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Препарат Hyalual light"><figcaption>Hyalual</figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -411,7 +460,7 @@
     <div class="leader-txt">
       <p class="kicker"><i class="aim"></i><span data-i18n="ld.kicker">Руководитель клиники</span></p>
       <h2 data-split>Надежда Зиновьева</h2>
-      <p class="lead" data-i18n="ld.lead">Философия клиники - не&nbsp;навредить и&nbsp;подчеркнуть естественность красоты.</p>
+      <p class="lead" data-i18n="ld.lead">Философия клиники - не&nbsp;навредить, а&nbsp;подчеркнуть естественность красоты.</p>
       <a class="btn btn-navy" href="#forma"><span data-i18n="hero.book">Записаться на приём</span><svg class="ic"><use href="#ic-arr"/></svg></a>
     </div>
   </div>
@@ -465,8 +514,8 @@
     <div class="faq-list">
       <details class="qa" open><summary><span data-i18n="fq.q1">Больно ли удалять татуаж и&nbsp;татуировку лазером?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a1">В&nbsp;отзывах в&nbsp;2ГИС клиенты описывают процедуру как почти безболезненную. Ощущения индивидуальны, специалист расскажет о&nbsp;них на&nbsp;приёме.</p></div></details>
       <details class="qa"><summary><span data-i18n="fq.q2">Сколько сеансов нужно, чтобы удалить татуировку или татуаж?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a2">Удаление проходит курсом. Количество сеансов зависит от&nbsp;размера и&nbsp;пигмента, его определяет специалист на&nbsp;приёме. По&nbsp;отзывам клиентов, пигмент становится светлее после первого сеанса.</p></div></details>
-      <details class="qa"><summary><span data-i18n="fq.q3">Будет ли результат инъекций выглядеть естественно?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a3">Принцип клиники&nbsp;- не&nbsp;навредить и&nbsp;подчеркнуть естественность красоты. В&nbsp;контурной пластике губ специалисты придерживаются правила: не&nbsp;гнаться за&nbsp;объёмом, а&nbsp;выбирать эстетику.</p></div></details>
-      <details class="qa"><summary><span data-i18n="fq.q4">Сколько стоят процедуры?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a4">Ботулинотерапия 3&nbsp;зон&nbsp;- 35&nbsp;000&nbsp;тг, фулфейс&nbsp;- 55&nbsp;000&nbsp;тг, контурная пластика губ&nbsp;- 39&nbsp;000&nbsp;тг, удаление татуажа и&nbsp;татуировки&nbsp;- от&nbsp;10&nbsp;000&nbsp;тг. Стоимость остальных процедур уточняйте при записи.</p></div></details>
+      <details class="qa"><summary><span data-i18n="fq.q3">Будет ли результат инъекций выглядеть естественно?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a3">Принцип клиники&nbsp;- не&nbsp;навредить, а&nbsp;подчеркнуть естественность красоты. В&nbsp;контурной пластике губ специалисты придерживаются правила: не&nbsp;гнаться за&nbsp;объёмом, а&nbsp;выбирать эстетику.</p></div></details>
+      <details class="qa"><summary><span data-i18n="fq.q4">Сколько стоят процедуры?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a4">Ботулинотерапия 3&nbsp;зон&nbsp;- 35&nbsp;000&nbsp;тг, Full face&nbsp;- 55&nbsp;000&nbsp;тг, контурная пластика губ&nbsp;- 39&nbsp;000&nbsp;тг, удаление татуажа и&nbsp;татуировки&nbsp;- от&nbsp;10&nbsp;000&nbsp;тг. Стоимость остальных процедур уточняйте при записи.</p></div></details>
       <details class="qa"><summary><span data-i18n="fq.q5">Есть ли противопоказания?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a5">Противопоказания есть у&nbsp;каждой процедуры. Специалист уточняет их на&nbsp;приёме до&nbsp;начала процедуры.</p></div></details>
       <details class="qa"><summary><span data-i18n="fq.q6">Как оплатить процедуру?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a6">Принимаем оплату наличными, банковской картой и&nbsp;по&nbsp;QR-коду.</p></div></details>
     </div>
@@ -488,7 +537,7 @@
       <label class="fld"><span data-i18n="fm.proc">Процедура</span>
         <select name="proc">
           <option data-i18n="fm.o1">Ботулинотерапия 3 зон</option>
-          <option data-i18n="fm.o2">Ботулинотерапия фулфейс</option>
+          <option data-i18n="fm.o2">Ботулинотерапия Full face</option>
           <option data-i18n="fm.o3">Контурная пластика губ</option>
           <option data-i18n="fm.o4">Удаление татуажа</option>
           <option data-i18n="fm.o5">Удаление татуировки</option>
@@ -557,6 +606,6 @@
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/SplitText.min.js" defer></script>
 <script src="assets/vendor/lenis.min.js" defer></script>
-<script src="script.js?v=20261204-8" defer></script>
+<script src="script.js?v=20261205-1" defer></script>
 </body>
 </html>
