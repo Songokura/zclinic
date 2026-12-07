@@ -9,4 +9,4 @@ Allow: /
 Disallow: /assets/lang/
 Disallow: /*lang=kk
 
-Sitemap: https://songokura.github.io/zclinic/sitemap.xml
+Sitemap: https://zclinic-kokshetau.kz/sitemap.xml
