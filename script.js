@@ -236,36 +236,49 @@
 
   /* ---------- сцена «проход насадки» ---------- */
   function passScene() {
-    var svg = $('.pass-svg'), orn = $('#orn');
-    if (!svg || !orn) return;
+    var box = $('.pass');
+    if (!box) return;
+    var svgs = $$('.pass-svg', box), orns = $$('.orn', box);
+    var done = $('.pass-done', box), ink = $('.pass-ink', box), tool = $('#pass-tool');
     var P = [[330, 196], [470, 118], [650, 256], [884, 168]];
     function bz(t) {
       var u = 1 - t, a = u * u * u, b = 3 * u * u * t, c = 3 * u * t * t, e = t * t * t;
       return [a * P[0][0] + b * P[1][0] + c * P[2][0] + e * P[3][0], a * P[0][1] + b * P[1][1] + c * P[2][1] + e * P[3][1]];
     }
-    var dStr = 'M' + P[0] + ' C' + P[1] + ' ' + P[2] + ' ' + P[3];
-    var html = '<path d="' + dStr + '" stroke-width="2.6"/>';
+    var f = function (n) { return n.toFixed(1); };
+    var html = '<path d="M' + P[0] + ' C' + P[1] + ' ' + P[2] + ' ' + P[3] + '" stroke-width="2.6"/>';
     for (var i = 0; i < 11; i++) {
       var t = 0.05 + i * 0.088, p = bz(t), q = bz(t + 0.01);
       var ang = Math.atan2(q[1] - p[1], q[0] - p[0]) + (i % 2 ? 1 : -1) * 0.95;
       var L = 62 - i * 3.2, tx = p[0] + Math.cos(ang) * L, ty = p[1] + Math.sin(ang) * L;
       var nx = -Math.sin(ang) * L * 0.30, ny = Math.cos(ang) * L * 0.30, mx = (p[0] + tx) / 2, my = (p[1] + ty) / 2;
-      var f = function (n) { return n.toFixed(1); };
       html += '<path stroke-width="2" d="M' + f(p[0]) + ' ' + f(p[1]) + ' Q' + f(mx + nx) + ' ' + f(my + ny) + ' ' + f(tx) + ' ' + f(ty) + ' Q' + f(mx - nx) + ' ' + f(my - ny) + ' ' + f(p[0]) + ' ' + f(p[1]) + '"/>';
       html += '<path stroke-width="1.1" d="M' + f(p[0]) + ' ' + f(p[1]) + ' L' + f(p[0] + (tx - p[0]) * 0.8) + ' ' + f(p[1] + (ty - p[1]) * 0.8) + '"/>';
     }
     var e2 = bz(1);
     html += '<circle cx="' + (e2[0] + 12) + '" cy="' + (e2[1] - 6) + '" r="5" stroke-width="2"/><circle cx="' + (e2[0] + 26) + '" cy="' + (e2[1] + 6) + '" r="3.5" stroke-width="2"/>';
-    orn.innerHTML = html;
+    /* рисунок вставлен в каждый слой напрямую, без <use>: в Safari <use> не всегда перерисовывается */
+    orns.forEach(function (g) { g.innerHTML = html; });
 
-    var tool = $('#pass-tool'), rp = $('#r-passed'), ra = $('#r-ahead');
-    function fit() { svg.setAttribute('viewBox', mqM.matches ? '300 20 600 320' : '0 0 1200 340'); }
-    fit(); mqM.addEventListener('change', fit);
-    function set(x) {
-      tool.setAttribute('transform', 'translate(' + x.toFixed(1) + ' 180)');
-      rp.setAttribute('width', x.toFixed(1));
-      ra.setAttribute('x', x.toFixed(1)); ra.setAttribute('width', (1200 - x).toFixed(1));
+    /* граница «стёрто / ещё нет» - CSS clip-path по слоям в пикселях: его перерисовывают все браузеры,
+       в отличие от атрибутов <clipPath>, которые Safari и Firefox после простоя иногда не обновляют */
+    var VB = [0, 0, 1200, 340], W = 0, H = 0, cur = 268;
+    function fit() {
+      VB = mqM.matches ? [300, 20, 600, 320] : [0, 0, 1200, 340];
+      svgs.forEach(function (s) { s.setAttribute('viewBox', VB.join(' ')); });
+      W = box.clientWidth; H = box.clientHeight; set(cur);
     }
+    function set(x) {
+      cur = x;
+      var k = Math.max(W / VB[2], H / VB[3]), px = (x - VB[0]) * k + (W - VB[2] * k) / 2;
+      px = Math.max(0, Math.min(W, px));
+      done.style.clipPath = 'inset(0 ' + (W - px).toFixed(1) + 'px 0 0)';
+      ink.style.clipPath = 'inset(0 0 0 ' + px.toFixed(1) + 'px)';
+      tool.setAttribute('transform', 'translate(' + x.toFixed(1) + ' 180)');
+    }
+    fit();
+    mqM.addEventListener('change', fit);
+    if (w.ResizeObserver) new ResizeObserver(fit).observe(box); else w.addEventListener('resize', fit);
     if (!w.gsap || REDUCED) { set(640); return; }
     var st = { x: 268 };
     set(st.x);
@@ -481,8 +494,10 @@
     /* проявление блоков */
     var sets = ['.head .lead', '.price', '.price-list .fine', '.plate-price', '.plate-list li', '.plate-rev',
       '.scar-txt .lead', '.scar-price', '.scar-scene', '.res-box', '.res-foot', '.row', '.fact', '.link-arr',
-      '.step', '.qa', '.form', '.cont-list>div', '.locator', '.pass'];
+      '.step', '.qa', '.form', '.cont-list>div', '.locator'];
     g.set(sets.join(','), { opacity: 0, y: 26 });
+    g.set('.pass', { opacity: 0 });
+    ST.create({ trigger: '.pass', start: 'top 90%', once: true, onEnter: function () { g.to('.pass', { opacity: 1, duration: 0.9 }); } });
     ST.batch(sets.join(','), {
       start: 'top 90%', once: true,
       onEnter: function (els) { g.to(els, { opacity: 1, y: 0, duration: 0.9, stagger: 0.07, overwrite: true, clearProps: 'transform' }); }

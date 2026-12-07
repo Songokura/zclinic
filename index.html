@@ -34,7 +34,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500&amp;family=Golos+Text:wght@400;500;600&amp;display=swap" rel="stylesheet"></noscript>
 <link rel="preload" as="image" href="assets/video/laser-hero-poster.webp" media="(min-width: 761px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/video/laser-hero-m2-poster.webp" media="(max-width: 760px)" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=20261207-2">
+<link rel="stylesheet" href="styles.css?v=20261207-3">
 <script src="https://lead-bot.sultan-askarov-kz.workers.dev/t.js" data-site="zclinic" defer></script>
 </head>
 <body>
@@ -189,19 +189,19 @@
         <pattern id="p-skin" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#0E1B33" fill-opacity=".10"/></pattern>
         <pattern id="p-stamp" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.900" fill="#C9A45C"/></pattern>
         <linearGradient id="g-band" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".14" stop-color="#fff" stop-opacity=".85"/><stop offset=".86" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-        <clipPath id="c-passed"><rect id="r-passed" x="0" y="0" width="300" height="340"/></clipPath>
-        <clipPath id="c-ahead"><rect id="r-ahead" x="300" y="0" width="900" height="340"/></clipPath>
-        <clipPath id="c-lane"><rect x="250" y="96" width="700" height="168" rx="20"/></clipPath>
-        <g id="orn" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
       </defs>
       <rect x="0" y="60" width="1200" height="240" fill="url(#g-band)"/>
       <rect x="0" y="60" width="1200" height="240" fill="url(#p-skin)"/>
       <path d="M0 60H1200M0 300H1200" stroke="#0E1B33" stroke-opacity=".12" stroke-dasharray="2 8"/>
-      <g clip-path="url(#c-passed)">
-        <g clip-path="url(#c-lane)"><rect x="250" y="96" width="700" height="168" fill="url(#p-stamp)" opacity=".55"/></g>
-        <use href="#orn" stroke="#0E1B33" stroke-opacity=".13"/>
-      </g>
-      <g clip-path="url(#c-ahead)"><use href="#orn" stroke="#16264a"/></g>
+    </svg>
+    <svg class="pass-svg pass-l pass-done" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMid slice">
+      <rect x="250" y="96" width="700" height="168" rx="20" fill="url(#p-stamp)" opacity=".55"/>
+      <g class="orn" fill="none" stroke="#0E1B33" stroke-opacity=".13" stroke-linecap="round" stroke-linejoin="round"></g>
+    </svg>
+    <svg class="pass-svg pass-l pass-ink" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMid slice">
+      <g class="orn" fill="none" stroke="#16264a" stroke-linecap="round" stroke-linejoin="round"></g>
+    </svg>
+    <svg class="pass-svg pass-l pass-top" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMid slice">
       <g id="pass-tool" transform="translate(300 180)">
         <path d="M0 -84 L44 -150" stroke="url(#g-gold)" stroke-width="9" stroke-linecap="round"/>
         <path d="M44 -150 L74 -195" stroke="#0E1B33" stroke-width="28" stroke-linecap="round"/>
@@ -615,6 +615,6 @@
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/SplitText.min.js" defer></script>
 <script src="assets/vendor/lenis.min.js" defer></script>
-<script src="script.js?v=20261207-2" defer></script>
+<script src="script.js?v=20261207-3" defer></script>
 </body>
 </html>
