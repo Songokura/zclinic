@@ -34,7 +34,7 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500&amp;family=Golos+Text:wght@400;500;600&amp;display=swap" rel="stylesheet"></noscript>
 <link rel="preload" as="image" href="assets/video/laser-hero-poster.webp" media="(min-width: 761px)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/video/laser-hero-m2-poster.webp" media="(max-width: 760px)" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=20261205-3">
+<link rel="stylesheet" href="styles.css?v=20261207-1">
 <script src="https://lead-bot.sultan-askarov-kz.workers.dev/t.js" data-site="zclinic" defer></script>
 </head>
 <body>
@@ -110,7 +110,7 @@
   <div class="wrap hero-in">
     <p class="kicker kicker-light"><i class="aim"></i><span data-i18n="hero.kicker">Кокшетау · Косметология ZCLINIC · 6&nbsp;лет работы</span></p>
     <h1 class="hero-h1" data-split data-i18n="hero.h1">Лазерная и&nbsp;инъекционная косметология в&nbsp;Кокшетау</h1>
-    <p class="hero-lead" data-i18n="hero.lead"><span class="ln">Ботулинотерапия 3&nbsp;зон&nbsp;- 35&nbsp;000&nbsp;тг</span><span class="ln">Ботулинотерапия Full face&nbsp;- 55&nbsp;000&nbsp;тг</span><span class="ln">Контурная пластика губ&nbsp;- 39&nbsp;000&nbsp;тг</span><span class="ln">Лазерное удаление татуажа и&nbsp;татуировок&nbsp;- от&nbsp;10&nbsp;000&nbsp;тг</span></p>
+    <p class="hero-lead" data-i18n="hero.lead"><span class="ln">Ботулинотерапия 3&nbsp;зон&nbsp;- 35&nbsp;000&nbsp;тг</span><span class="ln">Ботулинотерапия Full face&nbsp;- <s>70&nbsp;000</s> <b>55&nbsp;000&nbsp;тг</b></span><span class="ln">Контурная пластика губ&nbsp;- <s>50&nbsp;000</s> <b>39&nbsp;000&nbsp;тг</b></span><span class="ln">Лазерное удаление татуажа и&nbsp;татуировок&nbsp;- от&nbsp;10&nbsp;000&nbsp;тг</span></p>
     <div class="hero-cta">
       <a class="btn btn-gold" href="#forma"><span data-i18n="hero.book">Записаться на приём</span><svg class="ic"><use href="#ic-arr"/></svg></a>
       <a class="btn btn-ghost" data-wa href="https://wa.me/77083859247" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-wa"/></svg><span data-i18n="hero.wa">Написать в WhatsApp</span></a>
@@ -142,7 +142,7 @@
 
       <div class="price-list">
         <article class="price price-ny" id="botulinoterapiya">
-          <p class="price-badge" data-i18n="inj.ny">Новогоднее спецпредложение</p>
+          <div class="price-tags"><p class="price-badge" data-i18n="inj.ny">Новогодняя акция</p></div>
           <div class="price-top">
             <h3 data-i18n="inj.c1.t">Ботулинотерапия 3&nbsp;зон</h3>
             <p class="price-sum"><b data-count="35000">35&nbsp;000</b><span data-i18n="cur">тг</span></p>
@@ -151,21 +151,22 @@
           <a class="btn btn-navy btn-sm" data-wa="Ботулинотерапия 3 зон - 35 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a>
         </article>
         <article class="price price-ny" id="fullface">
-          <p class="price-badge" data-i18n="inj.ny">Новогоднее спецпредложение</p>
+          <div class="price-tags"><p class="price-badge" data-i18n="inj.ny">Новогодняя акция</p><p class="price-off" data-i18n="off15">Скидка 15&nbsp;000&nbsp;тг</p></div>
           <div class="price-top">
             <h3 data-i18n="inj.c2.t">Ботулинотерапия Full face</h3>
-            <p class="price-sum"><b data-count="55000">55&nbsp;000</b><span data-i18n="cur">тг</span></p>
+            <p class="price-sum price-sale"><s class="price-old"><span class="vh" data-i18n="was">Было</span>70&nbsp;000</s><b data-count="55000">55&nbsp;000</b><span data-i18n="cur">тг</span></p>
           </div>
           <p class="price-txt" data-i18n="inj.c2.d">Коррекция мимических морщин по&nbsp;всему лицу за&nbsp;один приём.</p>
-          <a class="btn btn-navy btn-sm" data-wa="Ботулинотерапия Full face - 55 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a>
+          <a class="btn btn-navy btn-sm" data-wa="Ботулинотерапия Full face по акции - 55 000 тг вместо 70 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a>
         </article>
-        <article class="price" id="guby">
+        <article class="price price-ny" id="guby">
+          <div class="price-tags"><p class="price-badge" data-i18n="inj.ny">Новогодняя акция</p><p class="price-off" data-i18n="off11">Скидка 11&nbsp;000&nbsp;тг</p></div>
           <div class="price-top">
             <h3 data-i18n="inj.c3.t">Контурная пластика губ</h3>
-            <p class="price-sum"><b data-count="39000">39&nbsp;000</b><span data-i18n="cur">тг</span></p>
+            <p class="price-sum price-sale"><s class="price-old"><span class="vh" data-i18n="was">Было</span>50&nbsp;000</s><b data-count="39000">39&nbsp;000</b><span data-i18n="cur">тг</span></p>
           </div>
           <p class="price-txt" data-i18n="inj.c3.d">Коррекция формы и&nbsp;объёма губ. Правило клиники&nbsp;- не&nbsp;гнаться за&nbsp;объёмом, а&nbsp;выбирать эстетику.</p>
-          <a class="btn btn-navy btn-sm" data-wa="Контурная пластика губ - 39 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a>
+          <a class="btn btn-navy btn-sm" data-wa="Контурная пластика губ по акции - 39 000 тг вместо 50 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a>
         </article>
         <p class="fine" data-i18n="inj.note">Новогодние цены действуют по&nbsp;акции. Имеются противопоказания, необходима консультация специалиста.</p>
       </div>
@@ -388,7 +389,7 @@
       <li class="row"><span class="row-t" data-i18n="srv.r1">Лазерное удаление татуажа бровей, губ, век</span><a class="row-b" data-wa="Лазерное удаление татуировки и татуажа" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a></li>
       <li class="row"><span class="row-t" data-i18n="srv.r2">Лазерное удаление татуировки</span><a class="row-b" data-wa="Лазерное удаление татуировки и татуажа" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a></li>
       <li class="row"><span class="row-t" data-i18n="srv.r3">Лазерная шлифовка шрамов, рубцов, папиллом</span><a class="row-b" data-wa="Лазерная шлифовка шрамов и рубцов, удаление папиллом" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a></li>
-      <li class="row"><span class="row-t" data-i18n="srv.r4">Контурная пластика губ</span><a class="row-b" data-wa="Контурная пластика губ - 39 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a></li>
+      <li class="row"><span class="row-t" data-i18n="srv.r4">Контурная пластика губ</span><a class="row-b" data-wa="Контурная пластика губ по акции - 39 000 тг вместо 50 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a></li>
       <li class="row" id="lipolitiki"><span class="row-t" data-i18n="srv.r5">Процедуры липолитиков, уменьшение жировых отложений</span><a class="row-b" data-wa="Процедуры липолитиков" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a></li>
       <li class="row" id="chistka-lica"><span class="row-t" data-i18n="srv.r6">Комбинированная чистка лица</span><a class="row-b" data-wa="Комбинированная чистка лица" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a></li>
       <li class="row"><span class="row-t" data-i18n="srv.r7">Ботулинотерапия</span><a class="row-b" data-wa="Ботулинотерапия 3 зон - 35 000 тг" href="https://wa.me/77083859247" target="_blank" rel="noopener"><span data-i18n="book">Записаться</span><svg class="ic"><use href="#ic-arr"/></svg></a></li>
@@ -523,7 +524,7 @@
       <details class="qa" open><summary><span data-i18n="fq.q1">Больно ли удалять татуаж и&nbsp;татуировку лазером?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a1">В&nbsp;отзывах в&nbsp;2ГИС клиенты описывают процедуру как почти безболезненную. Ощущения индивидуальны, специалист расскажет о&nbsp;них на&nbsp;приёме.</p></div></details>
       <details class="qa"><summary><span data-i18n="fq.q2">Сколько сеансов нужно, чтобы удалить татуировку или татуаж?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a2">Удаление проходит курсом. Количество сеансов зависит от&nbsp;размера и&nbsp;пигмента, его определяет специалист на&nbsp;приёме. По&nbsp;отзывам клиентов, пигмент становится светлее после первого сеанса.</p></div></details>
       <details class="qa"><summary><span data-i18n="fq.q3">Будет ли результат инъекций выглядеть естественно?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a3">Принцип клиники&nbsp;- не&nbsp;навредить, а&nbsp;подчеркнуть естественность красоты. В&nbsp;контурной пластике губ специалисты придерживаются правила: не&nbsp;гнаться за&nbsp;объёмом, а&nbsp;выбирать эстетику.</p></div></details>
-      <details class="qa"><summary><span data-i18n="fq.q4">Сколько стоят процедуры?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a4">Ботулинотерапия 3&nbsp;зон&nbsp;- 35&nbsp;000&nbsp;тг, Full face&nbsp;- 55&nbsp;000&nbsp;тг, контурная пластика губ&nbsp;- 39&nbsp;000&nbsp;тг, удаление татуажа и&nbsp;татуировки&nbsp;- от&nbsp;10&nbsp;000&nbsp;тг. Стоимость остальных процедур уточняйте при записи.</p></div></details>
+      <details class="qa"><summary><span data-i18n="fq.q4">Сколько стоят процедуры?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a4">Ботулинотерапия 3&nbsp;зон&nbsp;- 35&nbsp;000&nbsp;тг, Full face&nbsp;- 55&nbsp;000&nbsp;тг вместо 70&nbsp;000&nbsp;тг, контурная пластика губ&nbsp;- 39&nbsp;000&nbsp;тг вместо 50&nbsp;000&nbsp;тг (новогодняя акция), удаление татуажа и&nbsp;татуировки&nbsp;- от&nbsp;10&nbsp;000&nbsp;тг. Стоимость остальных процедур уточняйте при записи.</p></div></details>
       <details class="qa"><summary><span data-i18n="fq.q5">Есть ли противопоказания?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a5">Противопоказания есть у&nbsp;каждой процедуры. Специалист уточняет их на&nbsp;приёме до&nbsp;начала процедуры.</p></div></details>
       <details class="qa"><summary><span data-i18n="fq.q6">Как оплатить процедуру?</span><i class="qa-x" aria-hidden="true"></i></summary><div class="qa-a"><p data-i18n="fq.a6">Принимаем оплату наличными, банковской картой и&nbsp;по&nbsp;QR-коду.</p></div></details>
     </div>
@@ -614,6 +615,6 @@
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/SplitText.min.js" defer></script>
 <script src="assets/vendor/lenis.min.js" defer></script>
-<script src="script.js?v=20261205-3" defer></script>
+<script src="script.js?v=20261207-1" defer></script>
 </body>
 </html>

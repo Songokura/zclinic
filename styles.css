@@ -203,6 +203,15 @@ h2,.h3-xl{font-family:var(--fd);font-weight:300;font-size:clamp(29px,3.5vw,56px)
 .price-badge{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border-radius:999px;background:linear-gradient(135deg,#E9CD8E,#C9A45C);color:var(--navy);font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 .price-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
 .price:first-child.price-ny{padding-top:0}
+.price-tags{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.price-tags .price-badge{grid-column:auto}
+.price-off{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--red);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.price-sale{flex-wrap:wrap;column-gap:14px}
+.price-sale b{color:var(--red)}
+.price-old{align-self:center;font-family:var(--fd);font-weight:300;font-size:clamp(22px,2vw,30px);line-height:1;color:rgba(14,27,51,.48);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;font-variant-numeric:tabular-nums}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.hero-lead s{color:rgba(255,255,255,.5);text-decoration-color:#FF6A60;text-decoration-thickness:1.5px}
+.hero-lead b{font-weight:700;color:#fff}
 .price-txt{color:var(--mute);font-size:16.5px}
 .price-list .fine{padding-top:18px;border-top:1px dotted rgba(14,27,51,.34)}
 @media (hover:hover){
@@ -215,6 +224,8 @@ h2,.h3-xl{font-family:var(--fd);font-weight:300;font-size:clamp(29px,3.5vw,56px)
   .inj-photo,.inj-lips{aspect-ratio:1/1}
   .price{grid-template-columns:minmax(0,1fr)}
   .price .btn{justify-self:start;margin-top:6px}
+  .price-tags{gap:6px}
+  .price-tags .price-badge,.price-off{font-size:11.5px;padding:5px 10px;letter-spacing:.05em}
 }
 
 /* лазер: проход */
@@ -569,3 +580,4 @@ h2,.h3-xl{font-family:var(--fd);font-weight:300;font-size:clamp(29px,3.5vw,56px)
 .as-credit a:hover,.as-credit a:focus-visible{opacity:1}
 .as-credit img{width:20px;height:20px;flex:none;border-radius:5px;display:block}
 .as-credit b{font-weight:700;letter-spacing:.01em}
+.price-top:has(.price-sale){flex-direction:column;align-items:flex-start;gap:10px}
