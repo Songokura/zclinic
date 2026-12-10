@@ -89,6 +89,18 @@
   burger.addEventListener('click', function () { menu(!d.body.classList.contains('menu-open')); });
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape') menu(false); });
 
+  /* конверсии Google Ads: тег и метки в <head> */
+  function fireConv(key) {
+    if (typeof w.gtag_report_conversion !== 'function' || !w.AW_CONV) return;
+    var to = w.AW_CONV[key];
+    if (to) w.gtag_report_conversion(undefined, to);
+  }
+  w.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"], a[href*="wa.me"]') : null;
+    if (!a) return;
+    fireConv(a.getAttribute('href').indexOf('tel:') === 0 ? 'phone' : 'contact');
+  }, true);
+
   /* якоря */
   d.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="#"]');
@@ -424,6 +436,7 @@
       if (tel.replace(/\D/g, '').length < 11) { ph.classList.add('is-err'); ph.focus(); return; }
       var sel = f.elements.proc, proc = RU[sel.options[sel.selectedIndex].getAttribute('data-i18n')] || sel.value;
       var text = 'Здравствуйте! Заявка с сайта ZCLINIC. Имя: ' + (name || '-') + '. Телефон: ' + tel + '. Процедура: ' + proc + '.';
+      fireConv('form');
       w.open(waUrl(text), '_blank', 'noopener');
       ok.hidden = false;
       var a = $('.aim', ok); if (a) { a.classList.remove('in'); void a.offsetWidth; a.classList.add('in'); }
